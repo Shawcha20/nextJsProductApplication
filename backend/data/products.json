@@ -1,0 +1,62 @@
+[
+  {
+    "id": "prod-001",
+    "title": "Wireless Bluetooth Headphones",
+    "shortDescription": "Premium noise-canceling headphones with 30-hour battery life",
+    "fullDescription": "Experience crystal-clear audio with our premium wireless Bluetooth headphones. Features active noise cancellation, 30-hour battery life, comfortable over-ear design, and seamless connectivity with all your devices. Perfect for music lovers, gamers, and professionals who demand the best audio quality.",
+    "price": 199.99,
+    "priority": "high",
+    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+    "createdAt": "2024-11-27T10:00:00.000Z"
+  },
+  {
+    "id": "prod-002",
+    "title": "Smart Fitness Watch",
+    "shortDescription": "Advanced health tracking with GPS and heart rate monitor",
+    "fullDescription": "Stay on top of your health and fitness goals with our advanced smartwatch. Features include GPS tracking, heart rate monitoring, sleep analysis, and water resistance up to 50 meters. Compatible with both iOS and Android devices. Track your workouts, receive notifications, and more.",
+    "price": 299.99,
+    "priority": "medium",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",
+    "createdAt": "2024-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "prod-003",
+    "title": "Professional Camera Drone",
+    "shortDescription": "4K camera drone with obstacle avoidance and 45-min flight time",
+    "fullDescription": "Capture stunning aerial footage with our professional-grade camera drone. Features a 4K HDR camera, 3-axis gimbal stabilization, intelligent obstacle avoidance, and an impressive 45-minute flight time. Perfect for photographers, videographers, and content creators looking to take their work to new heights.",
+    "price": 899.99,
+    "priority": "high",
+    "imageUrl": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800",
+    "createdAt": "2024-11-27T08:00:00.000Z"
+  },
+  {
+    "id": "prod-004",
+    "title": "Mechanical Gaming Keyboard",
+    "shortDescription": "RGB backlit keyboard with Cherry MX switches",
+    "fullDescription": "Elevate your gaming experience with our premium mechanical keyboard. Features genuine Cherry MX switches, per-key RGB lighting, durable aluminum frame, and programmable macros. The anti-ghosting technology ensures every keystroke is registered, giving you the competitive edge you need.",
+    "price": 149.99,
+    "priority": "medium",
+    "imageUrl": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=800",
+    "createdAt": "2024-11-27T07:00:00.000Z"
+  },
+  {
+    "id": "prod-005",
+    "title": "Portable Power Bank",
+    "shortDescription": "20000mAh fast charging power bank with LED display",
+    "fullDescription": "Never run out of battery again with our high-capacity portable power bank. With 20000mAh capacity, you can charge your smartphone multiple times. Features fast charging support, LED display showing remaining power, and multiple output ports for charging several devices simultaneously.",
+    "price": 49.99,
+    "priority": "low",
+    "imageUrl": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=800",
+    "createdAt": "2024-11-27T06:00:00.000Z"
+  },
+  {
+    "id": "prod-006",
+    "title": "Wireless Charging Pad",
+    "shortDescription": "Fast wireless charger compatible with all Qi-enabled devices",
+    "fullDescription": "Simplify your charging routine with our sleek wireless charging pad. Supports fast charging for all Qi-enabled devices including iPhones, Samsung Galaxy, and more. The slim, non-slip design looks great on any desk or nightstand. Features overheating protection and foreign object detection for safe charging.",
+    "price": 29.99,
+    "priority": "low",
+    "imageUrl": "https://images.unsplash.com/photo-1586816879360-004f5b0c51e3?w=800",
+    "createdAt": "2024-11-27T05:00:00.000Z"
+  }
+]
